@@ -1,4 +1,3 @@
-# Vector
 
 >std::vector is a sequence container that encapsulates dynamic size arrays
 
